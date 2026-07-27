@@ -11,7 +11,7 @@ get_option() {
 main() {
   local icon max_len max_plus title
 
-  icon=$(get_option "@redhat_icon" $'\U000F111B')
+  icon=$(get_option "@redhat_icon" '󱄛')
   max_len=$(get_option "@redhat_title_max_len" "25")
   max_plus=$((max_len + 1))
 
