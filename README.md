@@ -2,6 +2,8 @@
 
 A Red Hat branded status bar theme for tmux. White status bar with pill-in-pill tabs using the [official Red Hat brand color palette](https://www.redhat.com/en/about/brand/standards/color).
 
+![tmux-redhat screenshot](screenshot.png)
+
 ## Features
 
 - Clean white status bar with Red Hat fedora icon
